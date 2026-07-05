@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cbcseparator:block/nethersteel_cannon_separator"
+      }
+    }
+  ]
+}

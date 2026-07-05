@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cbcseparator:wrought_iron_cannon_separator",
+    "cbcseparator:cast_iron_cannon_separator",
+    "cbcseparator:bronze_cannon_separator"
+  ]
+}

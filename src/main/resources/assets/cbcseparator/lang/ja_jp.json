@@ -1,0 +1,9 @@
+{
+  "itemGroup.cbcseparator.separators": "CBC 分離ブロック",
+  "block.cbcseparator.log_cannon_separator": "木製大砲分離ブロック",
+  "block.cbcseparator.wrought_iron_cannon_separator": "錬鉄製大砲分離ブロック",
+  "block.cbcseparator.cast_iron_cannon_separator": "鋳鉄製大砲分離ブロック",
+  "block.cbcseparator.bronze_cannon_separator": "青銅製大砲分離ブロック",
+  "block.cbcseparator.steel_cannon_separator": "鋼鉄製大砲分離ブロック",
+  "block.cbcseparator.nethersteel_cannon_separator": "ネザースチール製大砲分離ブロック"
+}

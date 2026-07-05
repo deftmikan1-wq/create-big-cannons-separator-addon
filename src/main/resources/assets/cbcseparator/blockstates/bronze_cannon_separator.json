@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cbcseparator:block/bronze_cannon_separator"
+      }
+    }
+  ]
+}
