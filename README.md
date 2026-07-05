@@ -35,3 +35,7 @@ git push -u origin main
 ```
 
 If the remote already exists, use `git remote set-url origin https://github.com/<your-name>/<repo-name>.git` instead of `git remote add origin ...`.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
